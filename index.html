@@ -1,0 +1,1393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English by Neo | Complete Tenses Master</title>
+    <meta name="description" content="Free English tenses learning resource with Persian explanations. Master all 12 English tenses with examples, quizzes, and exercises.">
+    <meta name="keywords" content="English tenses, Persian, learn English, grammar, tenses, English by Neo">
+    <meta name="author" content="English by Neo">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Vazirmatn:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #4b6cb7;
+            --primary-dark: #182848;
+            --accent: #ffde59;
+            --present: #4CAF50;
+            --past: #F44336;
+            --future: #00BCD4;
+            --light: #f9f9f9;
+            --dark: #333;
+            --gray: #666;
+            --card-bg: #ffffff;
+            --shadow: 0 5px 15px rgba(0,0,0,0.08);
+            --radius: 12px;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            color: var(--dark);
+            line-height: 1.6;
+            min-height: 100vh;
+            position: relative;
+            overflow-x: hidden;
+        }
+        
+        /* Watermark */
+        .watermark {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) rotate(-45deg);
+            font-size: 6vw;
+            color: rgba(75, 108, 183, 0.03);
+            font-weight: 900;
+            white-space: nowrap;
+            z-index: 0;
+            pointer-events: none;
+            user-select: none;
+            font-family: 'Poppins', sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+        }
+        
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        /* Header */
+        header {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            border-radius: var(--radius);
+            padding: 2.5rem;
+            color: white;
+            text-align: center;
+            margin-bottom: 2rem;
+            box-shadow: var(--shadow);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23ffffff' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+            opacity: 0.3;
+        }
+        
+        .logo {
+            font-size: 2.8rem;
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .logo span {
+            color: var(--accent);
+        }
+        
+        .subtitle {
+            font-size: 1.4rem;
+            opacity: 0.9;
+            margin-bottom: 1rem;
+        }
+        
+        .tagline {
+            font-size: 1.1rem;
+            max-width: 800px;
+            margin: 0 auto;
+            opacity: 0.8;
+        }
+        
+        /* Navigation */
+        .main-nav {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin: 2rem 0;
+            flex-wrap: wrap;
+        }
+        
+        .nav-btn {
+            padding: 0.8rem 1.5rem;
+            background: var(--card-bg);
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: 600;
+            box-shadow: var(--shadow);
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.95rem;
+            color: var(--dark);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .nav-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.5), transparent);
+            transition: left 0.5s;
+        }
+        
+        .nav-btn:hover::before {
+            left: 100%;
+        }
+        
+        .nav-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+        }
+        
+        .nav-btn.active {
+            background: var(--primary);
+            color: white;
+        }
+        
+        .nav-btn.present.active {
+            background: var(--present);
+        }
+        
+        .nav-btn.past.active {
+            background: var(--past);
+        }
+        
+        .nav-btn.future.active {
+            background: var(--future);
+        }
+        
+        /* Stats */
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+        
+        .stat-card {
+            background: var(--card-bg);
+            padding: 1.5rem;
+            border-radius: var(--radius);
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s ease;
+        }
+        
+        .stat-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            line-height: 1;
+        }
+        
+        .stat-label {
+            font-size: 0.9rem;
+            color: var(--gray);
+            margin-top: 0.5rem;
+        }
+        
+        /* Tenses Grid */
+        .tenses-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        
+        .tense-card {
+            background: var(--card-bg);
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .tense-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+        }
+        
+        .card-header {
+            padding: 1.5rem;
+            color: white;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .card-header::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: rgba(255,255,255,0.3);
+        }
+        
+        .card-title {
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+        
+        .card-subtitle {
+            font-size: 0.9rem;
+            opacity: 0.9;
+            background: rgba(255,255,255,0.2);
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            display: inline-block;
+            backdrop-filter: blur(5px);
+        }
+        
+        .card-body {
+            padding: 1.5rem;
+            flex-grow: 1;
+        }
+        
+        .structure-box, .example-box {
+            background: #f8fafc;
+            padding: 1rem;
+            border-radius: 8px;
+            margin: 1rem 0;
+            border-left: 4px solid var(--primary);
+            position: relative;
+        }
+        
+        .example-box {
+            background: #fff9e6;
+            border-left-color: #ffc107;
+        }
+        
+        .box-label {
+            position: absolute;
+            top: 0.5rem;
+            right: 0.5rem;
+            font-size: 0.7rem;
+            font-weight: 600;
+            opacity: 0.6;
+            text-transform: uppercase;
+        }
+        
+        .structure-text {
+            font-family: 'Courier New', monospace;
+            font-size: 1rem;
+            color: var(--dark);
+        }
+        
+        .example-text {
+            font-style: italic;
+            color: var(--dark);
+        }
+        
+        .persian-text {
+            font-family: 'Vazirmatn', sans-serif;
+            direction: rtl;
+            text-align: justify;
+            line-height: 1.8;
+            margin: 1rem 0;
+            padding: 1rem;
+            background: #f0f7ff;
+            border-radius: 8px;
+            border-right: 4px solid var(--primary);
+        }
+        
+        /* Quiz Section */
+        .quiz-section {
+            background: var(--card-bg);
+            border-radius: var(--radius);
+            padding: 2rem;
+            margin: 3rem 0;
+            box-shadow: var(--shadow);
+            display: none;
+        }
+        
+        .quiz-section.active {
+            display: block;
+            animation: slideUp 0.5s ease;
+        }
+        
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .quiz-header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        
+        .quiz-header h2 {
+            color: var(--primary-dark);
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .progress-container {
+            height: 8px;
+            background: #e9ecef;
+            border-radius: 4px;
+            margin: 2rem 0;
+            overflow: hidden;
+        }
+        
+        .progress-bar {
+            height: 100%;
+            background: linear-gradient(90deg, var(--primary), var(--primary-dark));
+            width: 0%;
+            transition: width 0.5s ease;
+            border-radius: 4px;
+        }
+        
+        .question-container {
+            margin: 2rem 0;
+        }
+        
+        .question-text {
+            font-size: 1.2rem;
+            color: var(--primary-dark);
+            margin-bottom: 1.5rem;
+            font-weight: 500;
+        }
+        
+        .options-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 0.8rem;
+        }
+        
+        .option-btn {
+            padding: 1rem;
+            background: #f8f9fa;
+            border: 2px solid #dee2e6;
+            border-radius: 8px;
+            cursor: pointer;
+            text-align: left;
+            transition: all 0.3s ease;
+            font-size: 1rem;
+        }
+        
+        .option-btn:hover {
+            background: #e9ecef;
+            border-color: var(--primary);
+        }
+        
+        .option-btn.selected {
+            background: #e3f2fd;
+            border-color: var(--primary);
+            color: var(--primary-dark);
+        }
+        
+        .option-btn.correct {
+            background: #e8f5e9;
+            border-color: var(--present);
+            color: #2e7d32;
+        }
+        
+        .option-btn.incorrect {
+            background: #ffebee;
+            border-color: var(--past);
+            color: #c62828;
+        }
+        
+        .quiz-controls {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 2rem;
+        }
+        
+        .control-btn {
+            padding: 0.8rem 1.5rem;
+            background: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .control-btn:hover:not(:disabled) {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+        }
+        
+        .control-btn:disabled {
+            background: #adb5bd;
+            cursor: not-allowed;
+        }
+        
+        .result-container {
+            text-align: center;
+            padding: 2rem;
+        }
+        
+        .result-score {
+            font-size: 3.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin: 1rem 0;
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .result-message {
+            font-size: 1.2rem;
+            color: var(--gray);
+            margin-bottom: 2rem;
+        }
+        
+        /* Summary */
+        .summary-section {
+            background: var(--card-bg);
+            border-radius: var(--radius);
+            padding: 2rem;
+            margin: 3rem 0;
+            box-shadow: var(--shadow);
+            border-top: 8px solid var(--primary);
+        }
+        
+        .summary-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        
+        .summary-card {
+            padding: 1.5rem;
+            border-radius: var(--radius);
+            color: white;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 150px;
+            transition: transform 0.3s ease;
+        }
+        
+        .summary-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .summary-card i {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--card-bg);
+            border-radius: var(--radius);
+            padding: 2rem;
+            margin-top: 3rem;
+            text-align: center;
+            box-shadow: var(--shadow);
+        }
+        
+        .social-links {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 1rem;
+            margin: 1.5rem 0;
+            flex-wrap: wrap;
+        }
+        
+        .social-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.8rem 1.5rem;
+            background: #f8f9fa;
+            border-radius: 50px;
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .social-link:hover {
+            background: var(--primary);
+            color: white;
+            transform: translateY(-3px);
+        }
+        
+        .copyright {
+            margin-top: 1.5rem;
+            color: var(--gray);
+            font-size: 0.9rem;
+        }
+        
+        /* Back to Top */
+        .back-to-top {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            width: 50px;
+            height: 50px;
+            background: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+            z-index: 1000;
+        }
+        
+        .back-to-top.show {
+            display: flex;
+        }
+        
+        .back-to-top:hover {
+            background: var(--primary-dark);
+            transform: translateY(-5px);
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+            
+            .tenses-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .main-nav {
+                flex-direction: column;
+            }
+            
+            .nav-btn {
+                justify-content: center;
+            }
+            
+            .logo {
+                font-size: 2rem;
+            }
+            
+            .subtitle {
+                font-size: 1.1rem;
+            }
+            
+            .watermark {
+                font-size: 10vw;
+            }
+        }
+        
+        /* Print Styles */
+        @media print {
+            .main-nav, .quiz-section, .back-to-top, .watermark, footer {
+                display: none !important;
+            }
+            
+            header {
+                background: var(--primary) !important;
+                -webkit-print-color-adjust: exact;
+            }
+            
+            .tense-card {
+                break-inside: avoid;
+                box-shadow: none;
+                border: 1px solid #ddd;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Watermark -->
+    <div class="watermark">English by Neo</div>
+    
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <h1 class="logo">English by <span>Neo</span></h1>
+            <p class="subtitle">Master All 12 English Tenses</p>
+            <p class="tagline">Complete self-study guide with Persian explanations, examples, and interactive quiz</p>
+        </header>
+        
+        <!-- Navigation -->
+        <nav class="main-nav">
+            <button class="nav-btn active" id="btnAll">
+                <i class="fas fa-layer-group"></i> All Tenses
+            </button>
+            <button class="nav-btn present" id="btnPresent">
+                <i class="fas fa-calendar-day"></i> Present Tenses
+            </button>
+            <button class="nav-btn past" id="btnPast">
+                <i class="fas fa-history"></i> Past Tenses
+            </button>
+            <button class="nav-btn future" id="btnFuture">
+                <i class="fas fa-calendar-alt"></i> Future Tenses
+            </button>
+            <button class="nav-btn" id="btnQuiz">
+                <i class="fas fa-graduation-cap"></i> Practice Quiz
+            </button>
+            <button class="nav-btn" id="btnSummary">
+                <i class="fas fa-chart-pie"></i> Quick Summary
+            </button>
+        </nav>
+        
+        <!-- Stats -->
+        <div class="stats">
+            <div class="stat-card">
+                <div class="stat-number">12</div>
+                <div class="stat-label">Total Tenses</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">100+</div>
+                <div class="stat-label">Examples</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">10</div>
+                <div class="stat-label">Quiz Questions</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">24/7</div>
+                <div class="stat-label">Access</div>
+            </div>
+        </div>
+        
+        <!-- Tenses Grid -->
+        <div class="tenses-grid" id="tensesGrid">
+            <!-- Tenses will be loaded here -->
+        </div>
+        
+        <!-- Quiz Section -->
+        <section class="quiz-section" id="quizSection">
+            <div class="quiz-header">
+                <h2><i class="fas fa-graduation-cap"></i> Tenses Mastery Quiz</h2>
+                <p>Test your knowledge with 10 questions</p>
+            </div>
+            
+            <div class="progress-container">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+            
+            <div id="quizContent">
+                <!-- Quiz content will be loaded here -->
+            </div>
+        </section>
+        
+        <!-- Summary Section -->
+        <section class="summary-section">
+            <h2><i class="fas fa-lightbulb"></i> Key Takeaways</h2>
+            <p class="subtitle" style="text-align: center; margin-bottom: 2rem;">Essential points to remember</p>
+            
+            <div class="summary-grid">
+                <div class="summary-card" style="background: linear-gradient(135deg, #4CAF50, #2E7d32);">
+                    <i class="fas fa-check-circle"></i>
+                    <h3>Simple Tenses</h3>
+                    <p>For facts, habits, general truths</p>
+                </div>
+                <div class="summary-card" style="background: linear-gradient(135deg, #2196F3, #0D47A1);">
+                    <i class="fas fa-spinner"></i>
+                    <h3>Continuous Tenses</h3>
+                    <p>For ongoing actions</p>
+                </div>
+                <div class="summary-card" style="background: linear-gradient(135deg, #9C27B0, #4A148C);">
+                    <i class="fas fa-star"></i>
+                    <h3>Perfect Tenses</h3>
+                    <p>For completed actions</p>
+                </div>
+                <div class="summary-card" style="background: linear-gradient(135deg, #FF9800, #E65100);">
+                    <i class="fas fa-hourglass-half"></i>
+                    <h3>Perfect Continuous</h3>
+                    <p>For duration emphasis</p>
+                </div>
+            </div>
+            
+            <div class="persian-text" style="margin-top: 2rem;">
+                <strong>نکته مهم:</strong> هر زمان در انگلیسی از ترکیب سه عامل تشکیل می‌شود: زمان (گذشته، حال، آینده)، جنبه (ساده، استمراری، کامل) و حالت (مثبت، منفی، سوالی). تمرین مداوم کلید تسلط بر زمان‌هاست.
+            </div>
+        </section>
+        
+        <!-- Footer -->
+        <footer>
+            <h3>English by Neo</h3>
+            <p>Your personal English learning assistant</p>
+            
+            <div class="social-links">
+                <a href="https://instagram.com/_language_city_" target="_blank" class="social-link">
+                    <i class="fab fa-instagram"></i>
+                    <span>_language_city_</span>
+                </a>
+                <a href="mailto:contact@englishbyneo.com" class="social-link">
+                    <i class="fas fa-envelope"></i>
+                    <span>Contact</span>
+                </a>
+                <a href="#tensesGrid" class="social-link" id="btnStartLearning">
+                    <i class="fas fa-book"></i>
+                    <span>Start Learning</span>
+                </a>
+            </div>
+            
+            <div class="copyright">
+                <p>© 2023 English by Neo. All rights reserved.</p>
+                <p>This educational resource is part of Language City teaching program.</p>
+                <p>Designed for Persian-speaking English learners worldwide.</p>
+            </div>
+        </footer>
+        
+        <!-- Back to Top Button -->
+        <button class="back-to-top" id="backToTop">
+            <i class="fas fa-arrow-up"></i>
+        </button>
+    </div>
+
+    <script>
+        // Tense Data
+        const tensesData = [
+            {
+                id: 1,
+                name: "Present Simple",
+                persianName: "حال ساده",
+                structure: "Subject + Verb (s/es for he/she/it)",
+                example: "I <strong>eat</strong> breakfast every day.",
+                persianExample: "من هر روز صبحانه می‌خورم.",
+                usage: "برای عادت‌ها، کارهای روزمره، حقایق کلی و وقایع ثابت استفاده می‌شود.",
+                color: "#4CAF50",
+                category: "present",
+                type: "simple",
+                icon: "fa-check"
+            },
+            {
+                id: 2,
+                name: "Present Continuous",
+                persianName: "حال استمراری",
+                structure: "Subject + am/is/are + Verb-ing",
+                example: "She <strong>is reading</strong> a book now.",
+                persianExample: "او الآن دارد کتاب می‌خواند.",
+                usage: "برای کارهایی که در زمان حال و در لحظه صحبت در حال انجام هستند.",
+                color: "#2196F3",
+                category: "present",
+                type: "continuous",
+                icon: "fa-spinner"
+            },
+            {
+                id: 3,
+                name: "Present Perfect",
+                persianName: "حال کامل",
+                structure: "Subject + have/has + Past Participle",
+                example: "They <strong>have finished</strong> their homework.",
+                persianExample: "آنها تکالیف خود را تمام کرده‌اند.",
+                usage: "برای کارهایی که در گذشته انجام شده‌اند اما اثر یا ارتباط آنها با زمان حال باقی است.",
+                color: "#9C27B0",
+                category: "present",
+                type: "perfect",
+                icon: "fa-star"
+            },
+            {
+                id: 4,
+                name: "Present Perfect Continuous",
+                persianName: "حال کامل استمراری",
+                structure: "Subject + have/has been + Verb-ing",
+                example: "He <strong>has been studying</strong> for two hours.",
+                persianExample: "او دو ساعت است که دارد مطالعه می‌کند.",
+                usage: "برای کارهایی که در گذشته شروع شده و تا زمان حال ادامه داشته است (تأکید بر استمرار).",
+                color: "#FF9800",
+                category: "present",
+                type: "perfect-continuous",
+                icon: "fa-hourglass-half"
+            },
+            {
+                id: 5,
+                name: "Past Simple",
+                persianName: "گذشته ساده",
+                structure: "Subject + Verb (past form)",
+                example: "I <strong>watched</strong> a movie yesterday.",
+                persianExample: "من دیروز یک فیلم دیدم.",
+                usage: "برای کارهای تمام شده در گذشته که زمان مشخصی دارند.",
+                color: "#F44336",
+                category: "past",
+                type: "simple",
+                icon: "fa-history"
+            },
+            {
+                id: 6,
+                name: "Past Continuous",
+                persianName: "گذشته استمراری",
+                structure: "Subject + was/were + Verb-ing",
+                example: "We <strong>were playing</strong> football at 5 PM.",
+                persianExample: "ما ساعت ۵ بعدازظهر فوتبال بازی می‌کردیم.",
+                usage: "برای کارهایی که در زمان خاصی در گذشته در حال انجام بوده‌اند.",
+                color: "#E91E63",
+                category: "past",
+                type: "continuous",
+                icon: "fa-spinner"
+            },
+            {
+                id: 7,
+                name: "Past Perfect",
+                persianName: "گذشته کامل",
+                structure: "Subject + had + Past Participle",
+                example: "She <strong>had left</strong> before I arrived.",
+                persianExample: "او قبل از اینکه من برسم، رفته بود.",
+                usage: "برای کاری که قبل از کار دیگری در گذشته اتفاق افتاده باشد.",
+                color: "#795548",
+                category: "past",
+                type: "perfect",
+                icon: "fa-star"
+            },
+            {
+                id: 8,
+                name: "Past Perfect Continuous",
+                persianName: "گذشته کامل استمراری",
+                structure: "Subject + had been + Verb-ing",
+                example: "They <strong>had been waiting</strong> for an hour.",
+                persianExample: "آنها یک ساعت بود که منتظر بودند.",
+                usage: "برای کارهایی که قبل از زمان خاصی در گذشته در حال انجام بوده و تأکید روی مدت زمان دارد.",
+                color: "#607D8B",
+                category: "past",
+                type: "perfect-continuous",
+                icon: "fa-hourglass-half"
+            },
+            {
+                id: 9,
+                name: "Future Simple",
+                persianName: "آینده ساده",
+                structure: "Subject + will + Verb",
+                example: "I <strong>will call</strong> you tomorrow.",
+                persianExample: "من فردا به تو تلفن می‌زنم.",
+                usage: "برای تصمیم‌های لحظه‌ای، پیش‌بینی یا وعده درباره آینده.",
+                color: "#00BCD4",
+                category: "future",
+                type: "simple",
+                icon: "fa-calendar"
+            },
+            {
+                id: 10,
+                name: "Future Continuous",
+                persianName: "آینده استمراری",
+                structure: "Subject + will be + Verb-ing",
+                example: "This time tomorrow, I <strong>will be flying</strong> to Paris.",
+                persianExample: "فردا این وقت، خواهم داشت به پاریس پرواز می‌کنم.",
+                usage: "برای کارهایی که در زمان خاصی در آینده در حال انجام خواهند بود.",
+                color: "#8BC34A",
+                category: "future",
+                type: "continuous",
+                icon: "fa-spinner"
+            },
+            {
+                id: 11,
+                name: "Future Perfect",
+                persianName: "آینده کامل",
+                structure: "Subject + will have + Past Participle",
+                example: "By next year, she <strong>will have graduated</strong>.",
+                persianExample: "تا سال آینده، او فارغ‌التحصیل شده خواهد بود.",
+                usage: "برای کاری که قبل از زمان خاصی در آینده به پایان خواهد رسید.",
+                color: "#FF5722",
+                category: "future",
+                type: "perfect",
+                icon: "fa-star"
+            },
+            {
+                id: 12,
+                name: "Future Perfect Continuous",
+                persianName: "آینده کامل استمراری",
+                structure: "Subject + will have been + Verb-ing",
+                example: "In December, I <strong>will have been working</strong> here for 5 years.",
+                persianExample: "تا دسامبر، ۵ سال خواهد شد که من اینجا کار کرده‌ام.",
+                usage: "برای تأکید روی مدت زمان کاری که تا زمان خاصی در آینده ادامه خواهد داشت.",
+                color: "#673AB7",
+                category: "future",
+                type: "perfect-continuous",
+                icon: "fa-hourglass-end"
+            }
+        ];
+
+        // Quiz Data
+        const quizData = [
+            {
+                question: "Which tense is used for daily routines and habits?",
+                options: [
+                    "Present Simple",
+                    "Present Continuous",
+                    "Past Perfect",
+                    "Future Continuous"
+                ],
+                correct: 0,
+                explanation: "Present Simple is used for daily routines, habits, and general facts."
+            },
+            {
+                question: "What is the structure of Present Continuous tense?",
+                options: [
+                    "Subject + Verb-ing",
+                    "Subject + am/is/are + Verb-ing",
+                    "Subject + have/has + Verb-ing",
+                    "Subject + will + Verb-ing"
+                ],
+                correct: 1,
+                explanation: "Present Continuous structure: Subject + am/is/are + Verb-ing"
+            },
+            {
+                question: "Which tense describes an action that happened before another past action?",
+                options: [
+                    "Past Simple",
+                    "Past Continuous",
+                    "Past Perfect",
+                    "Present Perfect"
+                ],
+                correct: 2,
+                explanation: "Past Perfect is used for an action that happened before another past action."
+            },
+            {
+                question: "How do you form the Future Simple tense?",
+                options: [
+                    "Subject + will + Verb",
+                    "Subject + will be + Verb-ing",
+                    "Subject + will have + Verb",
+                    "Subject + going to + Verb"
+                ],
+                correct: 0,
+                explanation: "Future Simple structure: Subject + will + Verb"
+            },
+            {
+                question: "Which tense would you use for 'I have been studying for 3 hours'?",
+                options: [
+                    "Present Simple",
+                    "Present Perfect",
+                    "Present Perfect Continuous",
+                    "Past Perfect Continuous"
+                ],
+                correct: 2,
+                explanation: "Present Perfect Continuous emphasizes the duration of an action that started in the past and continues to the present."
+            },
+            {
+                question: "What is the Persian name for 'Past Continuous'?",
+                options: [
+                    "گذشته ساده",
+                    "گذشته استمراری",
+                    "گذشته کامل",
+                    "حال استمراری"
+                ],
+                correct: 1,
+                explanation: "Past Continuous = گذشته استمراری"
+            },
+            {
+                question: "Which tense is used for fixed timetables and schedules?",
+                options: [
+                    "Present Simple",
+                    "Present Continuous",
+                    "Future Simple",
+                    "Future Continuous"
+                ],
+                correct: 0,
+                explanation: "Present Simple is used for fixed timetables, schedules, and programs."
+            },
+            {
+                question: "What does 'Subject + had been + Verb-ing' represent?",
+                options: [
+                    "Present Perfect Continuous",
+                    "Past Perfect Continuous",
+                    "Future Perfect Continuous",
+                    "Past Continuous"
+                ],
+                correct: 1,
+                explanation: "Subject + had been + Verb-ing is the structure of Past Perfect Continuous."
+            },
+            {
+                question: "Which tense would you use for a temporary situation happening now?",
+                options: [
+                    "Present Simple",
+                    "Present Continuous",
+                    "Past Simple",
+                    "Future Simple"
+                ],
+                correct: 1,
+                explanation: "Present Continuous is used for temporary situations happening at the moment of speaking."
+            },
+            {
+                question: "What is the correct structure for Future Perfect?",
+                options: [
+                    "Subject + will + have + Verb-ing",
+                    "Subject + will + have + Past Participle",
+                    "Subject + will + be + Past Participle",
+                    "Subject + will + have been + Verb-ing"
+                ],
+                correct: 1,
+                explanation: "Future Perfect structure: Subject + will have + Past Participle"
+            }
+        ];
+
+        // App State
+        let currentFilter = 'all';
+        let currentQuizQuestion = 0;
+        let quizScore = 0;
+        let userAnswers = [];
+        let quizActive = false;
+
+        // DOM Elements
+        const tensesGrid = document.getElementById('tensesGrid');
+        const quizSection = document.getElementById('quizSection');
+        const quizContent = document.getElementById('quizContent');
+        const progressBar = document.getElementById('progressBar');
+        const backToTopBtn = document.getElementById('backToTop');
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', function() {
+            renderTenses();
+            setupEventListeners();
+            
+            // Scroll handling
+            window.addEventListener('scroll', handleScroll);
+            
+            // Back to top
+            backToTopBtn.addEventListener('click', () => {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+        });
+
+        // Render tenses
+        function renderTenses() {
+            tensesGrid.innerHTML = '';
+            
+            const filteredTenses = currentFilter === 'all' 
+                ? tensesData 
+                : tensesData.filter(t => t.category === currentFilter);
+            
+            if (filteredTenses.length === 0) {
+                tensesGrid.innerHTML = `
+                    <div style="grid-column: 1/-1; text-align: center; padding: 3rem;">
+                        <i class="fas fa-search" style="font-size: 3rem; color: #ccc; margin-bottom: 1rem;"></i>
+                        <h3>No tenses found</h3>
+                        <p>Try selecting a different category.</p>
+                    </div>
+                `;
+                return;
+            }
+            
+            filteredTenses.forEach(tense => {
+                const card = document.createElement('div');
+                card.className = 'tense-card';
+                
+                card.innerHTML = `
+                    <div class="card-header" style="background: ${tense.color};">
+                        <h3 class="card-title">
+                            <i class="fas ${tense.icon}"></i> ${tense.name}
+                        </h3>
+                        <div class="card-subtitle">${tense.persianName}</div>
+                    </div>
+                    <div class="card-body">
+                        <div class="structure-box">
+                            <div class="box-label">Structure</div>
+                            <div class="structure-text">${tense.structure}</div>
+                        </div>
+                        <div class="example-box">
+                            <div class="box-label">Example</div>
+                            <div class="example-text">${tense.example}</div>
+                        </div>
+                        <div class="persian-text">
+                            <strong>کاربرد:</strong> ${tense.usage}<br><br>
+                            <strong>مثال فارسی:</strong> ${tense.persianExample}
+                        </div>
+                    </div>
+                `;
+                
+                tensesGrid.appendChild(card);
+            });
+        }
+
+        // Setup event listeners
+        function setupEventListeners() {
+            // Navigation buttons
+            document.getElementById('btnAll').addEventListener('click', () => {
+                setActiveNav('btnAll');
+                currentFilter = 'all';
+                hideQuiz();
+                renderTenses();
+            });
+            
+            document.getElementById('btnPresent').addEventListener('click', () => {
+                setActiveNav('btnPresent');
+                currentFilter = 'present';
+                hideQuiz();
+                renderTenses();
+            });
+            
+            document.getElementById('btnPast').addEventListener('click', () => {
+                setActiveNav('btnPast');
+                currentFilter = 'past';
+                hideQuiz();
+                renderTenses();
+            });
+            
+            document.getElementById('btnFuture').addEventListener('click', () => {
+                setActiveNav('btnFuture');
+                currentFilter = 'future';
+                hideQuiz();
+                renderTenses();
+            });
+            
+            document.getElementById('btnQuiz').addEventListener('click', () => {
+                setActiveNav('btnQuiz');
+                showQuiz();
+            });
+            
+            document.getElementById('btnSummary').addEventListener('click', () => {
+                setActiveNav('btnSummary');
+                hideQuiz();
+                document.querySelector('.summary-section').scrollIntoView({ behavior: 'smooth' });
+            });
+            
+            document.getElementById('btnStartLearning').addEventListener('click', (e) => {
+                e.preventDefault();
+                setActiveNav('btnAll');
+                currentFilter = 'all';
+                hideQuiz();
+                renderTenses();
+                tensesGrid.scrollIntoView({ behavior: 'smooth' });
+            });
+        }
+
+        function setActiveNav(activeId) {
+            // Remove active class from all
+            document.querySelectorAll('.nav-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            // Add to active
+            document.getElementById(activeId).classList.add('active');
+        }
+
+        function hideQuiz() {
+            quizSection.classList.remove('active');
+            quizActive = false;
+        }
+
+        function showQuiz() {
+            if (!quizActive) {
+                startQuiz();
+            }
+            quizSection.classList.add('active');
+            quizSection.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Quiz Functions
+        function startQuiz() {
+            quizActive = true;
+            currentQuizQuestion = 0;
+            quizScore = 0;
+            userAnswers = [];
+            showQuestion();
+        }
+
+        function showQuestion() {
+            if (currentQuizQuestion >= quizData.length) {
+                showResults();
+                return;
+            }
+            
+            const question = quizData[currentQuizQuestion];
+            const progress = ((currentQuizQuestion) / quizData.length) * 100;
+            progressBar.style.width = `${progress}%`;
+            
+            let optionsHtml = '';
+            question.options.forEach((option, index) => {
+                const isSelected = userAnswers[currentQuizQuestion] === index;
+                const isCorrect = index === question.correct;
+                const isIncorrect = userAnswers[currentQuizQuestion] === index && index !== question.correct;
+                
+                let className = 'option-btn';
+                if (isSelected) className += ' selected';
+                if (isCorrect && userAnswers[currentQuizQuestion] !== undefined) className += ' correct';
+                if (isIncorrect) className += ' incorrect';
+                
+                optionsHtml += `
+                    <button class="${className}" onclick="selectOption(${index})" 
+                            ${userAnswers[currentQuizQuestion] !== undefined ? 'disabled' : ''}>
+                        ${option}
+                    </button>
+                `;
+            });
+            
+            quizContent.innerHTML = `
+                <div class="question-container">
+                    <div class="question-text">
+                        Question ${currentQuizQuestion + 1}/${quizData.length}: ${question.question}
+                    </div>
+                    <div class="options-grid">
+                        ${optionsHtml}
+                    </div>
+                </div>
+                <div class="quiz-controls">
+                    <button class="control-btn" onclick="prevQuestion()" ${currentQuizQuestion === 0 ? 'disabled' : ''}>
+                        <i class="fas fa-arrow-left"></i> Previous
+                    </button>
+                    <button class="control-btn" onclick="nextQuestion()" ${userAnswers[currentQuizQuestion] === undefined ? 'disabled' : ''}>
+                        ${currentQuizQuestion === quizData.length - 1 ? 'Finish' : 'Next'} 
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            `;
+            
+            // Show explanation if answer selected
+            if (userAnswers[currentQuizQuestion] !== undefined) {
+                const explanationDiv = document.createElement('div');
+                explanationDiv.className = 'persian-text';
+                explanationDiv.innerHTML = `<strong>Explanation:</strong> ${question.explanation}`;
+                quizContent.querySelector('.question-container').appendChild(explanationDiv);
+            }
+        }
+
+        // Global functions for quiz
+        window.selectOption = function(index) {
+            userAnswers[currentQuizQuestion] = index;
+            const question = quizData[currentQuizQuestion];
+            
+            // Enable next button
+            quizContent.querySelector('.control-btn:last-child').disabled = false;
+            
+            // Update score if correct
+            if (index === question.correct) {
+                quizScore++;
+            }
+            
+            // Re-render to show selected state
+            showQuestion();
+        };
+
+        window.prevQuestion = function() {
+            if (currentQuizQuestion > 0) {
+                currentQuizQuestion--;
+                showQuestion();
+            }
+        };
+
+        window.nextQuestion = function() {
+            if (currentQuizQuestion < quizData.length - 1) {
+                currentQuizQuestion++;
+                showQuestion();
+            } else {
+                showResults();
+            }
+        };
+
+        function showResults() {
+            const percentage = Math.round((quizScore / quizData.length) * 100);
+            let message = '';
+            let emoji = '';
+            
+            if (percentage >= 90) {
+                message = "Outstanding! You're a tenses expert! 🎓";
+                emoji = "🏆";
+            } else if (percentage >= 70) {
+                message = "Great work! You have solid understanding. 👍";
+                emoji = "✨";
+            } else if (percentage >= 50) {
+                message = "Good effort! Review and try again. 📚";
+                emoji = "💪";
+            } else {
+                message = "Keep practicing! Use this guide to improve. 🌟";
+                emoji = "📖";
+            }
+            
+            progressBar.style.width = '100%';
+            
+            let reviewHtml = '<div style="text-align: left; margin-top: 2rem;"><h4>Review Your Answers:</h4>';
+            quizData.forEach((q, index) => {
+                const userAnswer = userAnswers[index];
+                const isCorrect = userAnswer === q.correct;
+                reviewHtml += `
+                    <div style="margin: 0.8rem 0; padding: 1rem; background: ${isCorrect ? '#e8f5e9' : '#ffebee'}; border-radius: 8px;">
+                        <strong>Q${index + 1}:</strong> ${q.question}<br>
+                        <span style="color: ${isCorrect ? '#2e7d32' : '#c62828'};">
+                            ${isCorrect ? '✓ Correct' : '✗ Incorrect'} - ${q.explanation}
+                        </span>
+                    </div>
+                `;
+            });
+            reviewHtml += '</div>';
+            
+            quizContent.innerHTML = `
+                <div class="result-container">
+                    <h3>Quiz Complete! ${emoji}</h3>
+                    <div class="result-score">${percentage}%</div>
+                    <div class="result-message">
+                        ${message}<br>
+                        You scored ${quizScore} out of ${quizData.length} correctly.
+                    </div>
+                    ${reviewHtml}
+                    <div style="margin-top: 2rem; display: flex; gap: 1rem; justify-content: center;">
+                        <button class="control-btn" onclick="restartQuiz()">
+                            <i class="fas fa-redo"></i> Try Again
+                        </button>
+                        <button class="control-btn" onclick="goToTenses()" style="background: #4CAF50;">
+                            <i class="fas fa-book"></i> Review Tenses
+                        </button>
+                    </div>
+                </div>
+            `;
+        }
+
+        window.restartQuiz = function() {
+            startQuiz();
+        };
+
+        window.goToTenses = function() {
+            setActiveNav('btnAll');
+            currentFilter = 'all';
+            hideQuiz();
+            renderTenses();
+            tensesGrid.scrollIntoView({ behavior: 'smooth' });
+        };
+
+        // Scroll handling
+        function handleScroll() {
+            // Back to top button
+            if (window.pageYOffset > 300) {
+                backToTopBtn.classList.add('show');
+            } else {
+                backToTopBtn.classList.remove('show');
+            }
+        }
+    </script>
+</body>
+</html>
